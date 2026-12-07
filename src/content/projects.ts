@@ -61,7 +61,9 @@ export const projects: Project[] = [
     title: "EasyLens",
     client: "EasyLens",
     category: "Identidade visual",
+    year: "2026",
     summary: "Logo e rótulo para um limpa lentes.",
+    problem: "A EasyLens ainda não tinha nada de marca. O pedido foi criar do zero a logo e o rótulo.",
     description: [
       "Criamos a logo e o rótulo da EasyLens, um limpa lentes. O símbolo é um óculos com uma gota em uma das lentes, então dá para entender o produto de cara. As cores são azul-marinho e turquesa.",
       "No rótulo de 30 ml, a marca fica na frente, com o modo de uso e os cuidados organizados ao lado.",
@@ -76,7 +78,9 @@ export const projects: Project[] = [
     title: "João Paulo Engenharia Civil",
     client: "João Paulo Engenharia Civil",
     category: "Identidade visual",
+    year: "2026",
     summary: "Um J que vira construção.",
+    problem: "A João Paulo Engenharia Civil ainda não tinha nada de marca. O pedido foi criar do zero a logo.",
     description: [
       "Criamos a logo da João Paulo Engenharia Civil. O J do nome ganha forma de prédio, com linhas que lembram uma estrutura em obra. A marca tem versões para fundo branco, azul e preto.",
     ],
