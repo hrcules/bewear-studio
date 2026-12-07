@@ -7,7 +7,7 @@ export type Project = {
   title: string;
   client: string;
   category: "Identidade visual" | "Landing page" | "Site" | "Instagram" | "Sistema";
-  year: string;
+  year?: string; // só quando confirmado
   summary: string; // uma linha, aparece no card
   description: string[]; // parágrafos da página do projeto
   cover: string; // imagem do card
@@ -18,7 +18,7 @@ export type Project = {
   // Campos opcionais do case: só aparecem na página quando preenchidos, com informação real.
   problem?: string; // como era a situação do cliente antes
   result?: string; // o que mudou depois da entrega
-  testimonial?: { quote: string; author: string }; // só com autorização do cliente
+  testimonial?: { quotes: string[]; author: string }; // só com autorização do cliente
   links?:{ behance?: string; live?: string; instagram?: string };
 };
 
@@ -35,7 +35,7 @@ export const projects: Project[] = [
       "O azul royal (#004AAD) é a cor principal e o dourado (#F1A530) aparece no símbolo e nos destaques. A tipografia combina Catchy Mager nos títulos com DM Sans nos textos.",
       "O projeto inclui versões da logomarca para fundos claros e escuros, reduções do símbolo, ícones e padrão de óculos, além das aplicações na fachada da loja e no vestuário.",
     ],
-    cover: "/projetos/imperio-das-oticas/11-encerramento.webp",
+    cover: "/projetos/imperio-das-oticas/capa-case.webp",
     gallery: [
       "/projetos/imperio-das-oticas/01-capa.webp",
       "/projetos/imperio-das-oticas/03-logomarca.webp",
@@ -48,6 +48,41 @@ export const projects: Project[] = [
       "/projetos/imperio-das-oticas/10-camiseta.webp",
     ],
     services: ["Logomarca", "Paleta e tipografia", "Elementos gráficos", "Fachada", "Vestuário"],
+    result:
+      "Depois da nova identidade, a Império das Óticas passou a usar a marca de forma consistente em todos os lugares onde aparece: redes sociais, anúncios e materiais da loja, como a fachada e as caixas de entrega.",
+    testimonial: {
+      quotes: ["Perfeito! Você é top!", "Agora podemos ter uma comunicação mais assertiva com o nosso público."],
+      author: "Cinthia, gerente da Império das Óticas",
+    },
+    links: {},
+  },
+  {
+    slug: "easylens",
+    title: "EasyLens",
+    client: "EasyLens",
+    category: "Identidade visual",
+    summary: "Logo e rótulo para um limpa lentes.",
+    description: [
+      "Criamos a logo e o rótulo da EasyLens, um limpa lentes. O símbolo é um óculos com uma gota em uma das lentes, então dá para entender o produto de cara. As cores são azul-marinho e turquesa.",
+      "No rótulo de 30 ml, a marca fica na frente, com o modo de uso e os cuidados organizados ao lado.",
+    ],
+    cover: "/projetos/easylens/capa-case.webp",
+    gallery: ["/projetos/easylens/capa-case.webp"],
+    services: ["Logo", "Rótulo"],
+    links: {},
+  },
+  {
+    slug: "joao-paulo-engenharia-civil",
+    title: "João Paulo Engenharia Civil",
+    client: "João Paulo Engenharia Civil",
+    category: "Identidade visual",
+    summary: "Um J que vira construção.",
+    description: [
+      "Criamos a logo da João Paulo Engenharia Civil. O J do nome ganha forma de prédio, com linhas que lembram uma estrutura em obra. A marca tem versões para fundo branco, azul e preto.",
+    ],
+    cover: "/projetos/joao-paulo-engenharia-civil/capa-case.webp",
+    gallery: ["/projetos/joao-paulo-engenharia-civil/capa-case.webp"],
+    services: ["Logo"],
     links: {},
   },
   {

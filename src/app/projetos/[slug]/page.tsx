@@ -53,7 +53,7 @@ export default async function ProjectPage({ params }: Props) {
       <header className="grid gap-10 lg:grid-cols-[1.3fr_1fr]">
         <div className="flex flex-col gap-5">
           <Badge variant="secondary" className="px-4 py-2 text-xs uppercase tracking-[0.12em]">
-            {project.category} · {project.year}
+            {[project.category, project.year].filter(Boolean).join(" · ")}
           </Badge>
           <h1 className="text-5xl font-extrabold tracking-tight">{project.title}</h1>
           {project.description.map((p, i) => (
@@ -125,7 +125,11 @@ export default async function ProjectPage({ params }: Props) {
 
       {project.testimonial && (
         <figure className="flex flex-col gap-4 rounded-3xl bg-secondary p-8 md:p-10">
-          <blockquote className="text-2xl font-semibold leading-snug">“{project.testimonial.quote}”</blockquote>
+          {project.testimonial.quotes.map((quote) => (
+            <blockquote key={quote} className="text-2xl font-semibold leading-snug">
+              “{quote}”
+            </blockquote>
+          ))}
           <figcaption className="text-[15px] text-muted-foreground">{project.testimonial.author}</figcaption>
         </figure>
       )}
