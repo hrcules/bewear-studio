@@ -15,11 +15,8 @@ export const site = {
   ],
   whatsapp: "5583999170411",
   whatsappDisplay: "(83) 99917-0411",
-  // [INSTAGRAM] O perfil do estúdio ainda não existe. Quando o Hércules criar a conta,
-  // preencha só o @ aqui (sem "@" e sem URL, ex.: "nomedaconta"): o botão do Instagram aparece sozinho.
-  // Enquanto estiver vazio, o botão fica oculto. Não usar @bewear.studio (é de outra pessoa).
-  instagram: "",
-  behance: "https://www.behance.net/SEU_USUARIO", // TODO
+  instagram: "studio.bewear", // só o @, sem "@" e sem URL
+  behance: "https://www.behance.net/hrcules",
   email: "contato@bewearstudio.com.br", // TODO
 };
 
@@ -27,4 +24,4 @@ export function whatsappLink(message = "Olá! Vim pelo site do Bewear Studio e q
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
-export const instagramLink = site.instagram ? `https://instagram.com/${site.instagram}` : null;
+export const instagramLink = site.instagram ? `https://www.instagram.com/${site.instagram}` : null;

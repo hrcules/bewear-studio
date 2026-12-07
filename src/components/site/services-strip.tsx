@@ -4,12 +4,12 @@ import { useEffect, useState } from "react";
 
 import { cn } from "@/lib/utils";
 
-// Promoção de dezembro (Tabela de preços): Combo Bewear + 1 mês de manutenção grátis.
+// Promoção do Combo, até 15/01/2027 (Tabela de preços): Combo Bewear + 1 mês de manutenção grátis.
 // Horário de Brasília (UTC-3, sem horário de verão).
-const PROMO_LAST_DAYS_FROM = new Date("2026-12-17T00:00:00-03:00").getTime();
-const PROMO_ENDS_AT = new Date("2026-12-20T23:59:59-03:00").getTime();
+const PROMO_LAST_DAYS_FROM = new Date("2027-01-12T00:00:00-03:00").getTime();
+const PROMO_ENDS_AT = new Date("2027-01-15T23:59:59-03:00").getTime();
 
-const PROMO_TEXT = "Combo Bewear R$ 780 + 1 mês de manutenção grátis · até 20/12";
+const PROMO_TEXT = "Combo Bewear R$ 780 + 1 mês de manutenção grátis · até 15/01";
 const PROMO_LAST_DAYS_TEXT = `Últimos dias: ${PROMO_TEXT}`;
 
 type PromoState = "normal" | "last-days" | "off";

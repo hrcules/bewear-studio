@@ -1,4 +1,4 @@
-import { AtSign, MessageCircle } from "lucide-react";
+import { AtSign, ExternalLink, MessageCircle } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { instagramLink, site, whatsappLink } from "@/content/site";
@@ -26,6 +26,11 @@ export function Contact() {
               </a>
             </Button>
           )}
+          <Button asChild size="lg" variant="outline" className="border-violet-300 bg-transparent text-white hover:bg-white/10 hover:text-white">
+            <a href={site.behance} target="_blank" rel="noopener noreferrer">
+              <ExternalLink /> Portfólio no Behance
+            </a>
+          </Button>
         </div>
       </div>
     </section>
