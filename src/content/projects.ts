@@ -12,6 +12,7 @@ export type Project = {
   description: string[]; // parágrafos da página do projeto
   cover: string; // imagem do card
   coverBg?: string; // cor de fundo do card quando a capa é um logo
+  unoptimized?: boolean; // serve as imagens da galeria direto, sem o otimizador da Vercel (já estão em WebP leve)
   coverInvert?: boolean; // inverte a capa (logo preto em fundo escuro)
   gallery: string[];
   services: string[];
@@ -103,6 +104,7 @@ export const projects: Project[] = [
     cover: "/logo-wordmark.svg",
     coverBg: "#18181b",
     coverInvert: true,
+    unoptimized: true,
     gallery: [
       "/projetos/bewear-shop/vitrine-desktop.webp",
       "/projetos/bewear-shop/produto-desktop.webp",

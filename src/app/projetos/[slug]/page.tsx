@@ -117,6 +117,7 @@ export default async function ProjectPage({ params }: Props) {
               width={1600}
               height={1000}
               sizes="(min-width: 768px) 50vw, 100vw"
+              unoptimized={project.unoptimized}
               className="h-auto w-full rounded-3xl border bg-muted object-contain"
             />
           </div>
