@@ -110,7 +110,8 @@ export default async function ProjectPage({ params }: Props) {
 
       <div className="grid gap-6 md:grid-cols-2">
         {project.gallery.map((src, i) => (
-          <div key={src} className={i === 0 ? "md:col-span-2" : undefined}>
+          // Com só duas imagens (computador e celular), as duas ocupam a largura toda.
+          <div key={src} className={i === 0 || project.gallery.length === 2 ? "md:col-span-2" : undefined}>
             <Image
               src={src}
               alt={`${project.title}, imagem ${i + 1}`}
